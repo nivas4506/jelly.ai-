@@ -1,0 +1,4 @@
+LangGraph==0.1.0
+# Add any other necessary packages below
+# e.g., openai==0.27.0
+# e.g., anthropic==0.1.0

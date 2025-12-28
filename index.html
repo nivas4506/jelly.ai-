@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jelly AI Agent - Web3 Powered Intelligence</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="background-animation">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🪼</span>
+                <span class="logo-text">Jelly AI</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#capabilities">Capabilities</a></li>
+                <li><a href="#code">Code</a></li>
+                <li><a href="chat.html">Try It</a></li>
+                <li><a href="#docs">Docs</a></li>
+            </ul>
+            <button class="connect-wallet-btn">
+                <span class="wallet-icon">💼</span>
+                Connect Wallet
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge">
+                    <span class="badge-dot"></span>
+                    Powered by LangGraph & Web3
+                </div>
+                <h1 class="hero-title">
+                    Meet jelly: Your Web3 AI Agent
+                </h1>
+                <p class="hero-description">
+                    A next-generation AI agent trained on 20+ programming languages, 
+                    powered by graph-based workflows and continuous learning capabilities.
+                </p>
+                <div class="hero-buttons">
+                    <a href="chat.html" class="btn btn-primary">
+                        <span>Start Chatting</span>
+                        <span class="btn-arrow">→</span>
+                    </a>
+                    <a href="#docs" class="btn btn-secondary">
+                        <span>View Documentation</span>
+                    </a>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">20+</div>
+                        <div class="stat-label">Programming Languages</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Built-in Tools</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Learning Capacity</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Core Features</h2>
+                <p class="section-subtitle">Powered by cutting-edge AI technology</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3>Graph-Based Workflows</h3>
+                    <p>Built on LangGraph for sophisticated state management and conditional routing through complex task flows.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Multi-Language Expert</h3>
+                    <p>Comprehensive knowledge of 20+ programming languages including Python, JavaScript, Rust, Go, and more.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3>15+ Utility Tools</h3>
+                    <p>File operations, system information, text processing, encoding, and advanced calculation capabilities.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Continuous Learning</h3>
+                    <p>Adapts and learns from every interaction, storing custom commands and user preferences automatically.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Training Metrics</h3>
+                    <p>Track performance with accuracy metrics, response times, and comprehensive evaluation systems.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Web3 Ready</h3>
+                    <p>Designed for the decentralized future with blockchain-compatible architecture and wallet integration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capabilities Section -->
+    <section id="capabilities" class="capabilities-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Jelly Can Do</h2>
+                <p class="section-subtitle">A versatile AI agent for all your needs</p>
+            </div>
+            <div class="capabilities-grid">
+                <div class="capability-card">
+                    <div class="capability-header">
+                        <span class="capability-icon">💬</span>
+                        <h3>Natural Conversations</h3>
+                    </div>
+                    <ul class="capability-list">
+                        <li>Context-aware responses</li>
+                        <li>Multi-turn dialogues</li>
+                        <li>Personality customization</li>
+                    </ul>
+                </div>
+                <div class="capability-card">
+                    <div class="capability-header">
+                        <span class="capability-icon">💻</span>
+                        <h3>Code Assistance</h3>
+                    </div>
+                    <ul class="capability-list">
+                        <li>Syntax help for 20+ languages</li>
+                        <li>Code examples & patterns</li>
+                        <li>Best practices guidance</li>
+                    </ul>
+                </div>
+                <div class="capability-card">
+                    <div class="capability-header">
+                        <span class="capability-icon">🔍</span>
+                        <h3>Information Retrieval</h3>
+                    </div>
+                    <ul class="capability-list">
+                        <li>Knowledge base search</li>
+                        <li>File system operations</li>
+                        <li>System information</li>
+                    </ul>
+                </div>
+                <div class="capability-card">
+                    <div class="capability-header">
+                        <span class="capability-icon">🧮</span>
+                        <h3>Task Execution</h3>
+                    </div>
+                    <ul class="capability-list">
+                        <li>Complex calculations</li>
+                        <li>Text processing</li>
+                        <li>Data encoding/decoding</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RAG Knowledge Section -->
+    <section id="rag" class="rag-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">RAG Knowledge System</h2>
+                <p class="section-subtitle">Retrieval-Augmented Generation for enhanced responses</p>
+            </div>
+            <div class="rag-content">
+                <div class="rag-explanation">
+                    <div class="rag-icon">🧠</div>
+                    <h3>What is RAG?</h3>
+                    <p>
+                        RAG (Retrieval-Augmented Generation) allows Jelly to retrieve relevant information from a knowledge base
+                        before generating responses. This ensures accurate, up-to-date answers grounded in stored knowledge.
+                    </p>
+                    <div class="rag-flow">
+                        <div class="flow-step">
+                            <span class="step-num">1</span>
+                            <span class="step-text">Query</span>
+                        </div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-step">
+                            <span class="step-num">2</span>
+                            <span class="step-text">Retrieve</span>
+                        </div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-step">
+                            <span class="step-num">3</span>
+                            <span class="step-text">Augment</span>
+                        </div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-step">
+                            <span class="step-num">4</span>
+                            <span class="step-text">Generate</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="rag-features-grid">
+                    <div class="rag-feature">
+                        <span class="rag-feature-icon">📚</span>
+                        <h4>Knowledge Base</h4>
+                        <p>Pre-loaded with programming, AI, and Web3 knowledge</p>
+                    </div>
+                    <div class="rag-feature">
+                        <span class="rag-feature-icon">🔍</span>
+                        <h4>Smart Retrieval</h4>
+                        <p>Finds most relevant documents for your query</p>
+                    </div>
+                    <div class="rag-feature">
+                        <span class="rag-feature-icon">✨</span>
+                        <h4>Context-Aware</h4>
+                        <p>Responses augmented with retrieved knowledge</p>
+                    </div>
+                    <div class="rag-feature">
+                        <span class="rag-feature-icon">📝</span>
+                        <h4>Custom Knowledge</h4>
+                        <p>Add your own documents to the knowledge base</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Code Playground Section -->
+    <section id="code" class="code-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Code Playground</h2>
+                <p class="section-subtitle">Write, test, and learn code with AI assistance</p>
+            </div>
+            <div class="code-playground">
+                <div class="code-controls">
+                    <div class="language-selector">
+                        <label for="languageSelect">Language:</label>
+                        <select id="languageSelect" class="language-dropdown">
+                            <option value="python">Python</option>
+                            <option value="javascript">JavaScript</option>
+                            <option value="java">Java</option>
+                            <option value="cpp">C++</option>
+                            <option value="csharp">C#</option>
+                            <option value="go">Go</option>
+                            <option value="rust">Rust</option>
+                            <option value="typescript">TypeScript</option>
+                        </select>
+                    </div>
+                    <div class="code-actions">
+                        <button class="code-btn" id="runCodeBtn">▶️ Run Code</button>
+                        <button class="code-btn" id="analyzeCodeBtn">🔍 Analyze</button>
+                        <button class="code-btn" id="explainCodeBtn">💡 Explain</button>
+                        <button class="code-btn" id="clearCodeBtn">🗑️ Clear</button>
+                    </div>
+                </div>
+                <div class="code-editor-container">
+                    <div class="code-editor">
+                        <div class="editor-header">
+                            <span class="editor-title">Code Editor</span>
+                            <span class="editor-language" id="currentLanguage">Python</span>
+                        </div>
+                        <textarea id="codeEditor" class="code-textarea" placeholder="# Write your code here...
+def hello_world():
+    print('Hello from Jelly AI!')
+    return 'Welcome to AI-powered coding!'
+
+# Call the function
+result = hello_world()
+print(result)"></textarea>
+                    </div>
+                    <div class="code-output">
+                        <div class="output-header">
+                            <span class="output-title">Output</span>
+                            <button class="copy-output-btn" id="copyOutputBtn">📋 Copy</button>
+                        </div>
+                        <div id="codeOutput" class="output-content">
+                            <div class="output-placeholder">Run your code to see the output here...</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="code-features">
+                    <div class="code-feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h4>Syntax Checking</h4>
+                        <p>Real-time syntax validation</p>
+                    </div>
+                    <div class="code-feature-card">
+                        <div class="feature-icon">🤖</div>
+                        <h4>AI Code Review</h4>
+                        <p>Get suggestions and improvements</p>
+                    </div>
+                    <div class="code-feature-card">
+                        <div class="feature-icon">📚</div>
+                        <h4>20+ Languages</h4>
+                        <p>Multi-language support</p>
+                    </div>
+                    <div class="code-feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h4>Instant Execution</h4>
+                        <p>Run code in real-time</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Code Snippets Library -->
+            <div class="code-snippets">
+                <h3>Quick Code Snippets</h3>
+                <div class="snippets-grid">
+                    <div class="snippet-card" data-lang="python" data-code="# Fibonacci sequence
+def fibonacci(n):
+    a, b = 0, 1
+    for _ in range(n):
+        print(a, end=' ')
+        a, b = b, a + b
+
+fibonacci(10)">
+                        <div class="snippet-header">
+                            <span class="snippet-lang">Python</span>
+                            <button class="use-snippet">Use</button>
+                        </div>
+                        <h4>Fibonacci Sequence</h4>
+                        <p>Generate Fibonacci numbers</p>
+                    </div>
+                    
+                    <div class="snippet-card" data-lang="javascript" data-code="// Async/Await Example
+async function fetchData(url) {
+    try {
+        const response = await fetch(url);
+        const data = await response.json();
+        console.log(data);
+        return data;
+    } catch (error) {
+        console.error('Error:', error);
+    }
+}
+
+fetchData('https://api.example.com/data');">
+                        <div class="snippet-header">
+                            <span class="snippet-lang">JavaScript</span>
+                            <button class="use-snippet">Use</button>
+                        </div>
+                        <h4>Async/Await API Call</h4>
+                        <p>Fetch data from API</p>
+                    </div>
+                    
+                    <div class="snippet-card" data-lang="python" data-code="# Quick Sort Algorithm
+def quick_sort(arr):
+    if len(arr) <= 1:
+        return arr
+    pivot = arr[len(arr) // 2]
+    left = [x for x in arr if x < pivot]
+    middle = [x for x in arr if x == pivot]
+    right = [x for x in arr if x > pivot]
+    return quick_sort(left) + middle + quick_sort(right)
+
+print(quick_sort([3, 6, 8, 10, 1, 2, 1]))">
+                        <div class="snippet-header">
+                            <span class="snippet-lang">Python</span>
+                            <button class="use-snippet">Use</button>
+                        </div>
+                        <h4>Quick Sort</h4>
+                        <p>Efficient sorting algorithm</p>
+                    </div>
+                    
+                    <div class="snippet-card" data-lang="javascript" data-code="// React Component
+import React, { useState } from 'react';
+
+function Counter() {
+    const [count, setCount] = useState(0);
+    
+    return (
+        <div>
+            <p>Count: {count}</p>
+            <button onClick={() => setCount(count + 1)}>
+                Increment
+            </button>
+        </div>
+    );
+}
+
+export default Counter;">
+                        <div class="snippet-header">
+                            <span class="snippet-lang">React</span>
+                            <button class="use-snippet">Use</button>
+                        </div>
+                        <h4>React Counter</h4>
+                        <p>Simple state management</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chat Interface Section -->
+    <section id="chat" class="chat-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Try Jelly Now</h2>
+                <p class="section-subtitle">Experience the power of AI-driven intelligence</p>
+            </div>
+            <div class="chat-container">
+                <div class="chat-sidebar">
+                    <div class="chat-header">
+                        <h3>Quick Commands</h3>
+                    </div>
+                    <div class="quick-commands">
+                        <button class="quick-cmd" data-cmd="help">📖 Help</button>
+                        <button class="quick-cmd" data-cmd="time">⏰ Current Time</button>
+                        <button class="quick-cmd" data-cmd="calculate 42 * 8">🧮 Calculate</button>
+                        <button class="quick-cmd" data-cmd="ask about python">🧠 Ask RAG</button>
+                        <button class="quick-cmd" data-cmd="rag stats">📊 RAG Stats</button>
+                        <button class="quick-cmd" data-cmd="learning stats">📚 Learning Stats</button>
+                    </div>
+                    <div class="agent-status">
+                        <div class="status-indicator">
+                            <span class="status-dot"></span>
+                            <span>Agent Online</span>
+                        </div>
+                        <div class="status-info">
+                            <div>Mode: Interactive</div>
+                            <div>Graph: LangGraph</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="chat-main">
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message agent-message">
+                            <div class="message-avatar">🤖</div>
+                            <div class="message-content">
+                                <div class="message-header">Jelly AI</div>
+                                <div class="message-text">
+                                    Hello! I'm Jelly, your intelligent AI agent. I can help you with programming questions,
+                                    calculations, file operations, and much more. Try typing a command or click one of the quick commands!
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-input-container">
+                        <input 
+                            type="text" 
+                            id="chatInput" 
+                            class="chat-input" 
+                            placeholder="Type your message or command..."
+                            autocomplete="off"
+                        >
+                        <button id="sendBtn" class="send-btn">
+                            <span>Send</span>
+                            <span class="send-icon">→</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documentation Section -->
+    <section id="docs" class="docs-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Documentation</h2>
+                <p class="section-subtitle">Get started with Jelly AI</p>
+            </div>
+            <div class="docs-grid">
+                <div class="doc-card">
+                    <h3>🚀 Quick Start</h3>
+                    <pre><code># Install dependencies
+pip install -r requirements.txt
+
+# Run the agent
+python agent.py
+
+# Or use LangGraph version
+python langgraph_agent.py</code></pre>
+                </div>
+                <div class="doc-card">
+                    <h3>📝 Available Commands</h3>
+                    <pre><code>help          - Show all commands
+time          - Get current time
+calculate X   - Perform calculations
+search TERM   - Search knowledge base
+note TEXT     - Create a note
+list files    - List directory files
+system info   - Get system information
+learning stats- View learning metrics</code></pre>
+                </div>
+                <div class="doc-card">
+                    <h3>🎓 Training the Agent</h3>
+                    <pre><code># Train with examples
+python train_agent.py
+
+# The agent learns from:
+# - User interactions
+# - Custom commands
+# - Preferences
+# - Feedback loops</code></pre>
+                </div>
+                <div class="doc-card">
+                    <h3>🔧 Configuration</h3>
+                    <pre><code># Edit config.py
+AGENT_NAME = "jelly"
+MODEL = "gpt-4"
+API_KEY = "your-key-here"
+
+# Supports:
+# - Custom personalities
+# - API integrations
+# - Tool configurations</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <span class="logo-icon">�</span>
+                        <span class="logo-text">Jelly AI</span>
+                    </div>
+                    <p>Next-generation AI agent powered by LangGraph and continuous learning.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#docs">Documentation</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="chat.html">Try It</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Technology</h4>
+                    <ul>
+                        <li>LangGraph</li>
+                        <li>LangChain</li>
+                        <li>Python 3.x</li>
+                        <li>Web3 Ready</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">🐙 GitHub</a>
+                        <a href="#" class="social-link">🐦 Twitter</a>
+                        <a href="#" class="social-link">💬 Discord</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Jelly AI Agent. Built with ❤️ for the Web3 era.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
