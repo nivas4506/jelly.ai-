@@ -4,14 +4,14 @@ A simple yet powerful AI agent built with Python that can process commands, main
 
 ## Features
 
-✨ **Core Capabilities**
+**Core Capabilities**
 - Interactive conversational interface
 - Command processing and routing
 - Conversation history tracking
 - Tool/action execution system
 - Extensible architecture
 
-🛠️ **Built-in Tools**
+**Built-in Tools**
 - **Time & Date**: Get current date and time
 - **Calculator**: Perform mathematical calculations
 - **Web Search**: Search capabilities (simulated, ready for API integration)
@@ -156,12 +156,12 @@ ANTHROPIC_API_KEY=your-api-key-here
 
 ## Advanced Features (Coming Soon)
 
-- 🔌 LLM API integration (OpenAI, Anthropic, etc.)
-- 🌐 Real web search capabilities
-- 💾 Persistent conversation storage
-- 🎨 Rich terminal UI with colors
-- 🔧 Plugin system for custom tools
-- 📊 Analytics and logging
+-  LLM API integration (OpenAI, Anthropic, etc.)
+-  Real web search capabilities
+-  Persistent conversation storage
+-  Rich terminal UI with colors
+-  Plugin system for custom tools
+-  Analytics and logging
 
 ## Integration with LLMs
 
